@@ -26,6 +26,7 @@
 
 [![ollama-compat](https://gh-stats.shravanthv.com/api/pin?username=shra26&repo=ollama-compatibility-checker&theme=tokyonight&hide_border=true)](https://github.com/shra26/ollama-compatibility-checker)
 [![nexa-rag-api](https://gh-stats.shravanthv.com/api/pin?username=shra26&repo=nexa-rag-api&theme=tokyonight&hide_border=true)](https://github.com/shra26/nexa-rag-api)
+[![gh-stats](https://gh-stats.shravanthv.com/api/pin?username=shra26&repo=gh-stats&theme=tokyonight&hide_border=true)](https://github.com/shra26/gh-stats)
 
 | Project | What it is | Stack |
 |---|---|---|
