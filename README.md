@@ -24,6 +24,8 @@
 
 ### Open source
 
+[![ollama-compat](https://gh-stats.shravanthv.com/api/pin?username=shra26&repo=ollama-compatibility-checker&theme=tokyonight&hide_border=true)](https://github.com/shra26/ollama-compatibility-checker)
+
 | Project | What it is | Stack |
 |---|---|---|
 | [ollama-compat](https://github.com/shra26/ollama-compatibility-checker) | One command shows which Ollama models your machine can run, and how fast. No account, no network. Ships through Homebrew and Scoop. | Go |
