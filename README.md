@@ -15,7 +15,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shravanth-v/)
 [![Website](https://img.shields.io/badge/shravanthv.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shravanthv.com)
-[![Meetup](https://img.shields.io/badge/AWS_Bay_Area-ED1C40?style=for-the-badge&logo=meetup&logoColor=white)](https://www.meetup.com/aws-bay-area/)
+[![Meetup](https://img.shields.io/badge/AWS_Bay_Area-ED1C40?style=for-the-badge&logo=meetup&logoColor=white)](https://www.meetup.com/aws-community-bay-area/)
 
 ### Languages and tools
 
