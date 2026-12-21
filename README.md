@@ -61,6 +61,6 @@ AWS Solutions Architect Associate · Certified Ethical Hacker (CEH) · Building 
 ### GitHub stats
 
 <p>
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=shra26&show_icons=true&hide_border=true&theme=tokyonight" />
-  <img height="165" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shra26&layout=compact&hide_border=true&theme=tokyonight" />
+  <img height="165" alt="GitHub stats" src="https://gh-stats.shravanthv.com/api?username=shra26&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" />
+  <img height="165" alt="Most used languages" src="https://gh-stats.shravanthv.com/api/top-langs?username=shra26&layout=compact&hide_border=true&theme=tokyonight" />
 </p>
