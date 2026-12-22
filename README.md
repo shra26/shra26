@@ -31,8 +31,20 @@
   <a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" width="48" height="48" /></a>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="48" height="48" /></a>
   <a href="https://kubernetes.io/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" title="Kubernetes" width="48" height="48" /></a>
-  <a href="https://aws.amazon.com/dynamodb/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=dynamodb" alt="DynamoDB" title="DynamoDB" width="48" height="48" /></a>
   <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" title="GitHub Actions" width="48" height="48" /></a>
+</p>
+
+<p>
+  <a href="https://aws.amazon.com/bedrock/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/e26e2c05daf8b6bc4c764669fc2be04c314ccb8c/dist/ArtificialIntelligence/Bedrock.png" alt="Amazon Bedrock" title="Amazon Bedrock" width="48" height="48" /></a>
+  <a href="https://aws.amazon.com/bedrock/agentcore/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/e26e2c05daf8b6bc4c764669fc2be04c314ccb8c/dist/ArtificialIntelligence/BedrockAgentCore.png" alt="Amazon Bedrock AgentCore" title="Amazon Bedrock AgentCore" width="48" height="48" /></a>
+  <a href="https://aws.amazon.com/lambda/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/e26e2c05daf8b6bc4c764669fc2be04c314ccb8c/dist/Compute/Lambda.png" alt="AWS Lambda" title="AWS Lambda" width="48" height="48" /></a>
+  <a href="https://aws.amazon.com/api-gateway/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/e26e2c05daf8b6bc4c764669fc2be04c314ccb8c/dist/NetworkingContentDelivery/APIGateway.png" alt="Amazon API Gateway" title="Amazon API Gateway" width="48" height="48" /></a>
+  <a href="https://aws.amazon.com/step-functions/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/e26e2c05daf8b6bc4c764669fc2be04c314ccb8c/dist/ApplicationIntegration/StepFunctions.png" alt="AWS Step Functions" title="AWS Step Functions" width="48" height="48" /></a>
+  <a href="https://aws.amazon.com/eventbridge/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/e26e2c05daf8b6bc4c764669fc2be04c314ccb8c/dist/ApplicationIntegration/EventBridge.png" alt="Amazon EventBridge" title="Amazon EventBridge" width="48" height="48" /></a>
+  <a href="https://aws.amazon.com/sqs/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/e26e2c05daf8b6bc4c764669fc2be04c314ccb8c/dist/ApplicationIntegration/SimpleQueueService.png" alt="Amazon SQS" title="Amazon SQS" width="48" height="48" /></a>
+  <a href="https://aws.amazon.com/dynamodb/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/e26e2c05daf8b6bc4c764669fc2be04c314ccb8c/dist/Database/DynamoDB.png" alt="Amazon DynamoDB" title="Amazon DynamoDB" width="48" height="48" /></a>
+  <a href="https://aws.amazon.com/s3/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/e26e2c05daf8b6bc4c764669fc2be04c314ccb8c/dist/Storage/SimpleStorageService.png" alt="Amazon S3" title="Amazon S3" width="48" height="48" /></a>
+  <a href="https://aws.amazon.com/cloudfront/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/e26e2c05daf8b6bc4c764669fc2be04c314ccb8c/dist/NetworkingContentDelivery/CloudFront.png" alt="Amazon CloudFront" title="Amazon CloudFront" width="48" height="48" /></a>
 </p>
 
 ### Open source
