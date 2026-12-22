@@ -13,10 +13,10 @@
 
 ### Connect with me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shravanth-v/)
-[![Website](https://img.shields.io/badge/shravanthv.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://shravanthv.com)
-[![Meetup](https://img.shields.io/badge/Meetup-AWS_Community_Bay_Area-ED1C40?style=for-the-badge&logo=meetup&logoColor=white)](https://www.meetup.com/aws-community-bay-area/)
-[![Luma](https://img.shields.io/badge/Luma-AWS_Community_Bay_Area-111111?style=for-the-badge)](https://luma.com/aws-community-bay-area)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shravanth_V-0A66C2?style=for-the-badge&labelColor=004182&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTQuOTggMy41YTIuNSAyLjUgMCAxIDEgMCA1IDIuNSAyLjUgMCAwIDEgMC01ek0zIDloNHYxMkgzek05IDloMy44djEuN2guMDVjLjUzLTEgMS44My0yLjA1IDMuNzctMi4wNUMyMC42IDguNjUgMjEgMTEuMiAyMSAxNC41VjIxaC00di01LjhjMC0xLjQtLjAzLTMuMi0xLjk1LTMuMi0xLjk1IDAtMi4yNSAxLjUyLTIuMjUgMy4xVjIxSDl6Ii8%2BPC9zdmc%2B "LinkedIn: Shravanth V")](https://www.linkedin.com/in/shravanth-v/)
+[![Website](https://img.shields.io/badge/Website-shravanthv.com-2EA043?style=for-the-badge&labelColor=1A7F37&logo=googlechrome&logoColor=white "Website: shravanthv.com")](https://shravanthv.com)
+[![Meetup](https://img.shields.io/badge/Meetup-AWS_Community_Bay_Area-ED1C40?style=for-the-badge&labelColor=B5152F&logo=meetup&logoColor=white "Meetup: AWS Community Bay Area")](https://www.meetup.com/aws-community-bay-area/)
+[![Luma](https://img.shields.io/badge/Luma-Event_Calendar-8B5CF6?style=for-the-badge&labelColor=6D28D9&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTcgMmgydjJoNlYyaDJ2MmgzYTEgMSAwIDAgMSAxIDF2MTVhMSAxIDAgMCAxLTEgMUg0YTEgMSAwIDAgMS0xLTFWNWExIDEgMCAwIDEgMS0xaDN6bTEyIDdINXYxMGgxNHpNNyAxMWgzdjNIN3oiLz48L3N2Zz4%3D "Luma: AWS Community Bay Area event calendar")](https://luma.com/aws-community-bay-area)
 
 ### Languages and tools
 
