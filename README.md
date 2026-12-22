@@ -20,7 +20,20 @@
 
 ### Languages and tools
 
-[![Tools](https://skillicons.dev/icons?i=aws,terraform,python,ts,go,react,nextjs,nodejs,docker,kubernetes,dynamodb,githubactions)](https://skillicons.dev)
+<p>
+  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=aws" alt="AWS" title="AWS" width="48" height="48" /></a>
+  <a href="https://developer.hashicorp.com/terraform" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=terraform" alt="Terraform" title="Terraform" width="48" height="48" /></a>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=python" alt="Python" title="Python" width="48" height="48" /></a>
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="48" height="48" /></a>
+  <a href="https://go.dev/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=go" alt="Go" title="Go" width="48" height="48" /></a>
+  <a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="48" height="48" /></a>
+  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" title="Next.js" width="48" height="48" /></a>
+  <a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" width="48" height="48" /></a>
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" title="Docker" width="48" height="48" /></a>
+  <a href="https://kubernetes.io/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=kubernetes" alt="Kubernetes" title="Kubernetes" width="48" height="48" /></a>
+  <a href="https://aws.amazon.com/dynamodb/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=dynamodb" alt="DynamoDB" title="DynamoDB" width="48" height="48" /></a>
+  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" title="GitHub Actions" width="48" height="48" /></a>
+</p>
 
 ### Open source
 
